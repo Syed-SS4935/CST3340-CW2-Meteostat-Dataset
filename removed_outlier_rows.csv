@@ -1,0 +1,7 @@
+station_id,city,date,temperature_min,temperature_mean,temperature_max,wind_gust,sunshine_duration,rhum
+03068,Lossiemouth,2022-02-24,0.1,2.1,5.3,232.4,,84.0
+03691,Sutton,2023-08-12,15.5,19.8,50.0,,,73.0
+03691,Sutton,2023-08-16,12.9,18.9,50.0,,,81.0
+03691,Sutton,2023-08-17,16.9,21.1,50.0,,,81.0
+03691,Sutton,2023-08-18,17.9,22.7,50.0,,,81.0
+03865,Southampton,2022-03-26,-35.0,9.5,18.0,24.2,,55.0
